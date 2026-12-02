@@ -320,6 +320,7 @@ V1.1.2版本以下
 
 （4）摸魚兒：<http://我不是.摸魚兒.top>
 
+（5）霜辉月明py：https://raw.githubusercontent.com/lm317379829/PyramidStore/pyramid/py.json
 （5）霜輝月明py：<https://999740.xyz/raw.githubusercontent.com/lm317379829/PyramidStore/pyramid/py.json>
 
 （6）小米小爆脾氣：<http://xhww.fun/小米/DEMO.json>
@@ -334,11 +335,12 @@ V1.1.2版本以下
 
 （11）俊于：<http://home.jundie.top:81/top98.json>
 
+（12）橘子柚：https://raw.githubusercontent.com/hackyjso/box/main/jzy.txt
 （12）橘子柚：<https://mirror.ghproxy.com/https://raw.githubusercontent.com/hackyjso/box/main/jzy.txt>
 
-（13）電視（自用）： <https://github.moeyy.xyz/raw.githubusercontent.com/qist/tvbox/master/jsm.json>
+（13）电视（自用）： <https://raw.githubusercontent.com/qist/tvbox/master/jsm.json>
 
-（14）github代理地址： `https://github.moeyy.xyz https://mirror.ghproxy.com/ https://gh-proxy.com https://ghproxy.net` 選擇一個速度快使用
+（14）github代理地址： `https://github.moeyy.xyz https://mirror.ghproxy.com/ https://gh-proxy.com https://ghproxy.net` 选择一个速度快使用
 
 （15） 還可以使用域名: `https://qist.ugigc.us.kg/jsm.json` cloudflare Pages 構建
 
@@ -346,7 +348,9 @@ V1.1.2版本以下
 
 模板文件json/tokentemplate.json
 
-特別警告：據傳阿里要求使用者不得使用多線程加速方式使用阿里雲盤資源，若併發連接數超過10有可能導致被限制訪問或封禁帳號的處理，所以下方線程限制設置超過10所需承擔的風險請使用者自行斟酌。
+2. 网盘授权配置：
+选择 《 配置 | 中心 》进行配置
+特别警告：据传阿里要求使用者不得使用多线程加速方式使用阿里云盘资源，若并发连接数超过10有可能导致被限制访问或封禁帐号的处理，所以下方线程限制设置超过10所需承担的风险请使用者自行斟酌。
 
 特別警告2：迅雷雲盤限制極為嚴格，不要嘗試單token多用戶異地使用，或多線程使用，隨時可能封號。
 
@@ -397,4 +401,10 @@ V1.1.2版本以下
 
 自用倉庫，如果喜歡，請Fork自用，謝謝！
 
+尽自己所能更新，不保证配置的有效性和时效性。
+
+一定要给app 存储权限不然认证会丢失不能写盘的
+### Star
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=qist/tvbox&type=Date)](https://star-history.dera.page/#qist/tvbox&Date)
 盡自己所能更新，不保證配置的有效性和時效性。

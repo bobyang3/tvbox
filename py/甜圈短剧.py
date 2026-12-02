@@ -4,13 +4,17 @@ import sys
 sys.path.append('..')
 from base.spider import Spider
 
+<<<<<<< HEAD:py/甜圈短剧.py
 
+=======
+>>>>>>> ef58ea9c8cafb25e7383aa990fd184bef867d6ae:xiaosa/py/甜圈短剧.py
 class Spider(Spider):
 
     def init(self, extend=""):
         pass
 
     def getName(self):
+<<<<<<< HEAD:py/甜圈短剧.py
         pass
 
     def isVideoFormat(self, url):
@@ -18,10 +22,20 @@ class Spider(Spider):
 
     def manualVideoCheck(self):
         pass
+=======
+        return "甜圈短剧"
+
+    def isVideoFormat(self, url):
+        return True
+
+    def manualVideoCheck(self):
+        return False
+>>>>>>> ef58ea9c8cafb25e7383aa990fd184bef867d6ae:xiaosa/py/甜圈短剧.py
 
     def destroy(self):
         pass
 
+<<<<<<< HEAD:py/甜圈短剧.py
     ahost='https://api.cenguigui.cn'
 
     headers = {
@@ -36,6 +50,23 @@ class Spider(Spider):
             'Sec-Fetch-Storage-Access': 'active',
             'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8',
         }
+=======
+    # 更新为新的域名
+    ahost = 'https://mov.cenguigui.cn'
+    
+    headers = {
+        'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36',
+        'sec-ch-ua-platform': '"macOS"',
+        'sec-ch-ua': '"Not/A)Brand";v="8", "Chromium";v="134", "Google Chrome";v="134"',
+        'DNT': '1',
+        'sec-ch-ua-mobile': '?0',
+        'Sec-Fetch-Site': 'cross-site',
+        'Sec-Fetch-Mode': 'no-cors',
+        'Sec-Fetch-Dest': 'video',
+        'Sec-Fetch-Storage-Access': 'active',
+        'Accept-Language': 'zh-CN,zh;q=0.9,en;q=0.8',
+    }
+>>>>>>> ef58ea9c8cafb25e7383aa990fd184bef867d6ae:xiaosa/py/甜圈短剧.py
 
     def homeContent(self, filter):
         result = {'class': [{'type_id': '推荐榜', 'type_name': '🔥 推荐榜'},
@@ -103,14 +134,23 @@ class Spider(Spider):
         return result
 
     def homeVideoContent(self):
+<<<<<<< HEAD:py/甜圈短剧.py
         pass
+=======
+        return []
+>>>>>>> ef58ea9c8cafb25e7383aa990fd184bef867d6ae:xiaosa/py/甜圈短剧.py
 
     def categoryContent(self, tid, pg, filter, extend):
         params = {
             'classname': tid,
             'offset': str((int(pg) - 1)),
         }
+<<<<<<< HEAD:py/甜圈短剧.py
         data = self.fetch(f'{self.ahost}/api/duanju/api.php', params=params, headers=self.headers).json()
+=======
+        # 更新请求路径为 /duanju/api.php
+        data = self.fetch(f'{self.ahost}/duanju/api.php', params=params, headers=self.headers).json()
+>>>>>>> ef58ea9c8cafb25e7383aa990fd184bef867d6ae:xiaosa/py/甜圈短剧.py
         videos = []
         for k in data['data']:
             videos.append({
@@ -129,23 +169,47 @@ class Spider(Spider):
         return result
 
     def detailContent(self, ids):
+<<<<<<< HEAD:py/甜圈短剧.py
         v=self.fetch(f'{self.ahost}/api/duanju/api.php', params={'book_id': ids[0]}, headers=self.headers).json()
         vod = {
+=======
+        # 更新请求路径为 /duanju/api.php
+        v = self.fetch(f'{self.ahost}/duanju/api.php', params={'book_id': ids[0]}, headers=self.headers).json()
+        vod = {
+            'vod_id': ids[0],
+            'vod_name': v.get('title'),
+>>>>>>> ef58ea9c8cafb25e7383aa990fd184bef867d6ae:xiaosa/py/甜圈短剧.py
             'type_name': v.get('category'),
             'vod_year': v.get('time'),
             'vod_remarks': v.get('duration'),
             'vod_content': v.get('desc'),
+<<<<<<< HEAD:py/甜圈短剧.py
             'vod_play_from': '嗷呜爱看短剧',
             'vod_play_url': '#'.join([f"{i['title']}${i['video_id']}" for i in v['data']])
         }
         return {'list':[vod]}
+=======
+            'vod_play_from': '爱看短剧',
+            'vod_play_url': '#'.join([f"{i['title']}${i['video_id']}" for i in v['data']])
+        }
+        return {'list': [vod]}
+>>>>>>> ef58ea9c8cafb25e7383aa990fd184bef867d6ae:xiaosa/py/甜圈短剧.py
 
     def searchContent(self, key, quick, pg="1"):
         return self.categoryContent(key, pg, True, {})
 
     def playerContent(self, flag, id, vipFlags):
+<<<<<<< HEAD:py/甜圈短剧.py
         data=self.fetch(f'{self.ahost}/api/duanju/api.php', params={'video_id': id}, headers=self.headers).json()
         return  {'parse': 0, 'url': data['data']['url'], 'header': self.headers}
 
     def localProxy(self, param):
         pass
+=======
+        # 更新请求路径为 /duanju/api.php
+        data = self.fetch(f'{self.ahost}/duanju/api.php', params={'video_id': id}, headers=self.headers).json()
+        return {'parse': 0, 'url': data['data']['url'], 'header': self.headers}
+
+    def localProxy(self, param):
+        pass
+>>>>>>> ef58ea9c8cafb25e7383aa990fd184bef867d6ae:xiaosa/py/甜圈短剧.py

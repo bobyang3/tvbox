@@ -2,7 +2,11 @@
 var rule = {
 	title: '农民影视',
 	//host:'https://www.nmddd.com',
+<<<<<<< HEAD
 	host: 'https://www.wwgz.cn/',
+=======
+	host: 'https://vip.wwgz.cn:5200',
+>>>>>>> ef58ea9c8cafb25e7383aa990fd184bef867d6ae
 	// hostJs: 'print(HOST);let html=request(HOST,{headers:{"User-Agent":MOBILE_UA}});let src = jsp.pdfh(html,"body&&a:eq(0)&&href");print(src);HOST=src',
 	url: '/vod-list-id-fyfilter.html',
 	// /vod-list-id-2-pg-1-order--by-time-class-0-year-2023-letter--area--lang-.html
