@@ -34,7 +34,6 @@ var rule = {
         desc: ".info:eq(0)&&Text",
         content: ".content&&Text",
         tabs: `js:
-<<<<<<< HEAD:js/人人电影网.js
             pdfh = jsp.pdfh;
             pdfa = jsp.pdfa;
             pd = jsp.pd;
@@ -112,47 +111,3 @@ var rule = {
     },
     搜索: 'li:has(img);h2&&Text;img&&data-original;.tags&&Text;a&&href',
 };
-=======
-        pdfh = jsp.pdfh;
-        pdfa = jsp.pdfa;
-        pd = jsp.pd;
-        TABS = [];
-        let d = pdfa(html, 'span a');
-        let tabsq = [];
-        
-        d.forEach(function(it) {
-            let burl = pdfh(it, 'a&&href');
-            if (burl && burl.includes("pan.quark.cn/s/")) {
-                tabsq.push("夸克网盘");
-            }
-        });
-        
-        if (tabsq.length > 0) TABS.push("夸克网盘");
-        log('生成TABS: ' + JSON.stringify(TABS));`,
-        lists: `js:
-        pdfh = jsp.pdfh;
-        pdfa = jsp.pdfa;
-        pd = jsp.pd;
-        LISTS = [];
-        let d = pdfa(html, 'span a');
-        let listq = [];
-        
-        d.forEach(function(it) {
-            let burl = pdfh(it, 'a&&href');
-            let title = pdfh(it, 'a&&Text');
-            
-            if (burl && burl.includes("pan.quark.cn/s/")) {
-                // 同时删除 ? 和 # 后面的内容
-                burl = burl.split('?')[0].split('#')[0];
-                let loopresult = title + '$' + burl;
-                listq.push(loopresult);
-            }
-        });
-        
-        if (listq.length > 0) {
-            LISTS = [listq];  // 修复重复添加的问题
-        }`,
-    },
-    搜索: 'li:has(img);h2&&Text;img&&data-original;.tags&&Text;a&&href',
-};
->>>>>>> ef58ea9c8cafb25e7383aa990fd184bef867d6ae:xiaosa/js/人人电影网.js
