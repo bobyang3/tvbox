@@ -30,11 +30,11 @@
    | 1. 蜂蜜影視TV     | 電視版 64  | 3876722       | <https://aftv.news/3876722> |     |
    | 1. 蜂蜜影視TV     | 手機版 v7a | 1650412       | <https://aftv.news/1650412> |     |
    | 1. 蜂蜜影視TV     | 手機版 64  | 4179606       | <https://aftv.news/4179606> |     |
-   | 2. WebHTV (蜂蜜多工能版)  | 電視版 v7a | 7645782 | <https://aftv.news/7645782> |     |
+   | 2. WebHTV (蜂蜜多工能版) [fish2018]  | 電視版 v7a | 7645782 | <https://aftv.news/7645782> |     |
    | 2. WebHTV (蜂蜜多工能版)  | 電視版 v8a | 6225370 | <https://aftv.news/6225370> |     |
    | 2. WebHTV (蜂蜜多工能版)  | 手機版 v7a | 9650556 | <https://aftv.news/9650556> |     |
    | 2. WebHTV (蜂蜜多工能版)  | 手機版 v8a | 4414272 | <https://aftv.news/4414272> |     |
-   | 3. MO TV (WebHTV多工能版)  | 電視版 v7a | 6253631 | <https://aftv.news/6253631> |     |
+   | 3. MO TV (WebHTV多工能版) [https://github.com/Silent1566/webhtv]     | 電視版 v7a | 6253631 | <https://aftv.news/6253631> |     |
    | 3. Mo TV (WebHTV多工能版)  | 電視版 v8a | 3473900 | <https://aftv.news/3473900> |     |
    | 3. Mo TV (WebHTV多工能版)  | 手機版 v7a | 8647017 | <https://aftv.news/8647017> |     |
    | 3. Mo TV (WebHTV多工能版)  | 手機版 v8a | 8825308 | <https://aftv.news/8825308> |     |
