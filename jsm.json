@@ -1,8 +1,8 @@
 {
-  "--spider3": "./jar/fan.txt",
+  "spider": "./jar/fan.txt",
   "--spider4": "https://raw.githubusercontent.com/bobyang3/tvbox/own/jar/fan.txt",
   "--spider2": "./jar/pg.jar",
-  "spider": "./jar/spider.jar",
+  "--5spider": "./jar/spider.jar",
   "danmaku": "http://127.0.0.1:9978/proxy?do=danmaku&name={name}&episode={episode}",
   "--note": "FROM: http://RobYang.dpdns.org",
   "--note12": "Source: http://www1.RobYang.dpdns.org/VodLive/sb8ffa",
