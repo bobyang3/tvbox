@@ -27,190 +27,70 @@
 // {"key":"SambaShare","name":"Samba分享","type":3,"api":"csp_SambaShare","searchable":0,"quickSearch":0,"changeable":0,"filterable":0,"timeout":60,"ext":"./lib/token.json$$$./json/sambashare.a.txt"},
 // {"key":"csp_BtSow","name":"磁力秀","type":3,"api":"csp_BtSow","timeout":60,"ext":"./lib/token.json$$$1"},
 // {"key":"csp_BtSearch","name":"磁力搜","type":3,"api":"csp_BtSearch","timeout":60,"ext":"./lib/token.json$$$1"},
+{"key":"drpy_js_ss直播","name":"📡ss直播","type":3,"api":"./lib/drpy2.min.js","ext":"./js/ss直播.js","timeout":30, "jar":"https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar" },
+{ "key": "36直播", "name": "📡36直播", "type": 3, "api": "./lib/drpy2.min.js", "searchable": 1, "quickSearch": 1, "filterable": 1, "order_num": 0, "ext": "./js/36直播[密].js", "jar":"https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar" },
+//{"key":"drpy_js_Missav","name":"Missav","type":3,"api":"./lib/drpy2.min.js","ext":"./js/Missav.js"},
+// {"key":"drpy_js_玩偶姐姐","name":"玩偶姐姐","type":3,"api":"./lib/drpy2.min.js","ext":"./js/玩偶姐姐.js"},
+{"key":"drpy_js_朱古力","name":"📡朱古力直播","type":3,"api":"./lib/drpy2.min.js","ext":"./js/朱古力.js", "jar":"https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar" },
+{ "key": "py_AiDou", "name": "📡AiDou(T4)直播", "type": 4, "api2": "https://py.doube.eu.org/spider?site=AiDou", "api": "./json/aidou4t.json", "searchable": 1, "quickSearch": 0, "filterable": 0, "changeable": 0, "style": { "type": "rect", "ratio": 1.5 } },
+{ "key": "py_rou", "name": "📡Rou(T3)直播", "type": 3, "api2": "https://d.kstore.dev/download/14756/python/vod_rou.py", "api": "./py/vod_rou.py", "searchable": 1, "quickSearch": 0, "filterable": 0, "changeable": 0 },
+
+
 {"key":"csp_Netflav","name":"Netflav","type":3,"api":"csp_Netflav","searchable":1,"quickSearch":1,"changeable":1,"filterable":0,"timeout":60},
-{"key":"SeHuaTang","name":"色花糖","type":3,"api":"csp_SeHuaTang","searchable":1,"quickSearch":1,"changeable":1,"filterable":0,"timeout":60,"style":{"type":"rect","ratio":1.5},"ext":"./lib/token.json"},
-{"key":"Xojav","name":"XOJav","type":3,"api":"csp_Xojav","searchable":1,"quickSearch":1,"changeable":1,"filterable":0,"timeout":60,"ext":"null$$$proxy","style":{"type":"rect","ratio":1.5}},
-{"key":"Cable","name":"CableAV","type":3,"api":"csp_Cable","searchable":1,"quickSearch":1,"changeable":1,"filterable":0,"timeout":60},
-{"key":"AvTime","name":"AvTime","type":3,"api":"csp_AvTime","searchable":1,"changeable":0},
-{"key":"Top888","name":"Top888","type":3,"api":"csp_Top888","searchable":1,"changeable":0},
-{"key":"csp_JavBus","name":"JavBus","type":3,"api":"csp_JavBus","searchable":1,"quickSearch":1,"filterable":1,"changeable":0,"style":{"type":"rect","ratio":1.77},"timeout":60,"ext":"./lib/token.json"},
-{"key":"csp_JavDb","name":"JavDb","type":3,"api":"csp_JavDb","searchable":1,"quickSearch":1,"filterable":1,"changeable":0,"style":{"type":"rect","ratio":1.77},"timeout":60,"ext":"./lib/token.json"},
-{"key":"泥巴","name":"泥巴","type":3,"api":"csp_NiNi","searchable":1,"ext":"1"},
+
 {"key":"玩偶","name":"玩偶","type":3,"api":"csp_Doll","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.309}},
 
 {"key":"18AV","name":"18AV","type":3,"api":"csp_Eighteen","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.485}},
-{"key":"Jable","name":"Jable","type":3,"api":"csp_Jable","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.77}},
-// {"key":"玩偶","name":"玩偶","type":3,"api":"csp_Doll","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.309}},
-// {"key":"18AV","name":"18AV","type":3,"api":"csp_Eighteen","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.485}},
-//list but won't play {"key":"MissAV","name":"MissAV","type":3,"api":"csp_Miss","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.78}},
-{"key":"csp_XYQHiker_missav",    "name": "MissAV",    "type": 3,    "api": "csp_XYQHiker",    "searchable": 1,    "quickSearch": 1,    "filterable": 1,    "ext": "./json/missav.json" , "jar": "./jar/xyq.jar"},
-{"key":"csp_XYQHiker_missav.app",    "name": "MissAV2",    "type": 3,    "api": "csp_XYQHiker",    "searchable": 1,    "quickSearch": 1,    "filterable": 1,    "ext": "./json/missav.app.json" , "jar": "./jar/xyq.jar"},
-{ "key": "py_Miss", "name": "MissAV(T4)", "type": 4, "api2": "https://py.doube.eu.org/spider?site=Miss", "api": "./json/missavtv.json", "searchable": 1, "quickSearch": 0, "filterable": 0, "changeable": 0 },
-{ "key": "csp_XYQHiker_missav.app2", "name": "MissAV.app", "type": 3, "api": "csp_XYQHiker", "jar": "./jar/XYQ.jar", "searchable": 1, "quickSearch": 0, "filterable": 0, "ext2": "https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/missav.app.json", "ext": "./json/missav.app.json", "style": { "type": "rect", "ratio": 1.6 } },
-//{"key":"Hanime","name":"Hanime","type":3,"api":"csp_Hanime","searchable":1,"recordable":0,"style":{"type":"rect","ratio":0.68}},
-// {"key":"黄色仓库","name":"黄色仓库","type":3,"api":"csp_XBPQ","jar":"./jar/XBPQ.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d","style":{"ratio":1.7},"ext":"./XBPQ/黄色仓库.json"},
-// {"key":"91黑料","name":"91黑料","type":3,"api":"csp_XBPQ","jar":"./jar/XBPQ.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d","searchable":1,"quickSearch":1,"filterable":1,"ext":"./XBPQ/91黑料.json"},
-// {"key":"色花堂","name":"色花堂","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./XBPQ/色花堂.json","jar":"./jar/XBPQ.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d"},
-// {"key":"我爱AV","name":"我爱AV","type":3,"api":"csp_XBPQ","searchable":1,"quickSearch":1,"filterable":1,"ext":"./XBPQ/我爱AV.json","jar":"./jar/XBPQ.jar;md5;4145467d49e0437dc43e8bbb79e3ff7d"},
-{"key":"drpy_js_ss直播","name":"ss直播","type":3,"api":"./lib/drpy2.min.js","ext":"./js/ss直播.js","timeout":30, "jar":"https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar" },
-{ "key": "36直播", "name": "36直播", "type": 3, "api": "./lib/drpy2.min.js", "searchable": 1, "quickSearch": 1, "filterable": 1, "order_num": 0, "ext": "./js/36直播[密].js", "jar":"https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar" },
+{ "key": "18av", "name": "18AV2", "type": 3, "api": "csp_XYQHiker", "jar": "./jar/xyqxbpq.jar", "searchable": 1, "quickSearch": 0, "filterable": 0, "ext": "./json/18av.json", "style": { "type": "rect", "ratio": 1.6 } },
 
-//{"key":"drpy_js_Missav","name":"Missav","type":3,"api":"./lib/drpy2.min.js","ext":"./js/Missav.js"},
-// {"key":"drpy_js_玩偶姐姐","name":"玩偶姐姐","type":3,"api":"./lib/drpy2.min.js","ext":"./js/玩偶姐姐.js"},
-{"key":"drpy_js_朱古力","name":"朱古力直播","type":3,"api":"./lib/drpy2.min.js","ext":"./js/朱古力.js", "jar":"https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar" },
-{ "key": "py_AiDou", "name": "AiDou(T4)直播", "type": 4, "api2": "https://py.doube.eu.org/spider?site=AiDou", "api": "./json/aidou4t.json", "searchable": 1, "quickSearch": 0, "filterable": 0, "changeable": 0, "style": { "type": "rect", "ratio": 1.5 } },
-{ "key": "py_rou", "name": "Rou(T3)直播", "type": 3, "api2": "https://d.kstore.dev/download/14756/python/vod_rou.py", "api": "./py/vod_rou.py", "searchable": 1, "quickSearch": 0, "filterable": 0, "changeable": 0 },
+{"key":"Jable","name":"Jable","type":3,"api":"csp_Jable","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.77}},
+{"key":"csp_XYQHiker_missav",    "name": "MissAV",    "type": 3,    "api": "csp_XYQHiker",    "searchable": 1,    "quickSearch": 1,    "filterable": 1,    "ext": "./json/missav.json" , "jar": "./jar/xyq.jar"},
+{ "key": "py_Miss", "name": "MissAV(T4)", "type": 4, "api2": "https://py.doube.eu.org/spider?site=Miss", "api": "./json/missavtv.json", "searchable": 1, "quickSearch": 0, "filterable": 0, "changeable": 0 },
+{ "key": "csp_XYQHiker_missav.app", "name": "MissAV(jar)", "type": 3, "api": "csp_XYQHiker", "jar": "./jar/XYQ.jar", "searchable": 1, "quickSearch": 0, "filterable": 0, "ext2": "https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/missav.app.json", "ext": "./json/missav.app.json", "style": { "type": "rect", "ratio": 1.6 } },
 
 { "key": "csp_XYQHiker_AV6K", "name": "AV6K", "type": 3, "api": "csp_XYQHiker", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": "./json/AV6K.json", "jar": "./jar/XYQ.jar" },
 { "key": "越南资源", "name": "越南资源", "type": 1, "api": "https://api.sexnguon.com/api.php/provide/vod/?ac=list", "api3 no preview": "./json/vietnam.json", "searchable": 1, "quickSearch": 0 },
 
 
-    // {"key":"155zy.com","name":"155","type":1,"api":"https://155api.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
-// {"key":"155api.com", "type":1,"api2": "https://155api.com/api.php/provide/vod/","api": "./json/155api.json", "isLock": true, "name": "155","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}}, 
-// {"key":"155api.com2", "type":1,"api": "https://155api.com/api.php/provide/vod/at/json", "isLock": true, "name": "155","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}}, 
-
-//{"key":"tantanzy.com","name":"探探","type":1,"api":"https://apittzy.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 {"key":"jkunzy.com","name":"jkun","type":1,"api":"https://jkunzyapi.com/api.php/provide/vod/?ac=list","api3 no preview":"./json/jkunzy.json","searchable":1,"filterable":1},
-// {"key":"gqzy.me","name":"搞起","type":1,"api":"https://caiji.gqjiexi.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 
 
 
 
 
-
-
-
-// {"key":"laoyazy.com","name":"老鸭","type":1,"api":"https://api.apilyzy.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 {"key":"senlinzy.com","name":"森林","type":1,"api":"https://slapibf.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
-// {"key":"timizy.cc","name":"甜蜜","type":1,"api":"https://tianmiapi.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 {"key":"didizy.com","name":"滴滴","type":1,"api":"https://api.ddapi.cc/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
-// {"key":"haosezyw.com","name":"好色","type":1,"api":"https://haosezyw.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
-// {"key":"vnzyz.com","name":"越南","type":1,"api":"https://vnzyz.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
-// {"key":"lyhzyw.com","name":"狼友会","type":1,"api":"https://api.lyhapi.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 {"key":"jingpinx.com","name":"精品下","type":1,"api":"https://www.jingpinx.com//api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 {"key":"avre.club","name":"黄瓜","type":1,"api":"https://www.avre06.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
-// {"key":"sesehuzy.com","name":"色虎","type":1,"api":"https://apisesehuzy.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 {"key":"naixxzy.com","name":"奶香香","type":1,"api":"https://naixxzy.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 {"key":"laosebizy.com","name":"老色逼","type":1,"api":"https://apilsbzy1.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
-//{"key":"www.caoliuzyw.com","name":"★草榴","type":1,"api":"https://www.caoliuzyw.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 
-// {"key":"xjjzyapi.com","name":"美少女","type":1,"api":"https://xjjzyapi.com/cjapi/sda/vod/?ac=list","searchable":1,"filterable":1},
-// {"key":"semaozy.com","name":"色猫(FQ)","type":1,"api":"https://caiji.semaozy.net/inc/apijson_vod.php","searchable":1,"filterable":1},
 
-// {"key":"kuaiavzy.com","name":"快av(FQ)","type":1,"api":"https://kuaiavzy.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
-// {"key":"量子","name":"量子","type":1,"api":"https://cj.lziapi.com/api.php/provide/vod","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"changeable":1},
-// {"key":"非凡","name":"非凡","type":1,"api":"http://cj.ffzyapi.com/api.php/provide/vod","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"changeable":1},
+
 {"key":"玉兔","name":"玉兔","type":0,"api":"https://apiyutu.com/api.php/provide/vod/at/xml/","searchable":1,"style":{"type":"rect","ratio":1.333},"quickSearch":1},
-//{"key":"奥斯卡网","name":"奥斯卡","type":1,"api":"https://aosikazy.com/api.php/provide/vod/","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url="},
-// {"key":"草帽","name":"草帽","type":1,"api":"https://cmzy.top/api.php/provide/vod/?ac=list","searchable":1,"playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url="},
-//{"key":"wmcj8.com","name":"成人05? 环亚","type":0,"api":"http://wmcj8.com/inc/sapi.php","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-// {"key":"环亚","name":"环亚","type":0,"api":"http://wmcj8.com/inc/sapi.php?ac=videolist"}, 
-// {"key":"wmcj8","name":"wmcj8","type":0,"api":"http://wmcj8.com/inc/sapi.php","searchable":1,"quickSearch":1}, 
-
-
-
 {"key":"apilj.com","name":"成人06 辣椒","type":1,"api":"http://apilj.com/api.php/provide/vod/at/json/","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-// {"key":"apilj.com","name":"成人11","type":1,"api":"http://apilj.com/api.php/provide/vod/at/json/","quickSearch":1,"searchable":1,"filterable":1}, 
-// {"key":"lajiaozy.com","name":"辣椒(FQ)","type":1,"api":"https://apilj.com/api.php/provide/vod/at/json/?ac=list","searchable":1,"filterable":1},
-
 {"key":"91md.me","name":"成人07 麻豆","type":1,"api":"http://91md.me/api.php/provide/vod/","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-// {"key":"91麻豆","name":"91麻豆","type":1,"api":"https://91md.me/api.php/provide/vod/","searchable":0,"quickSearch":0}, 
-// {"key":"91md","name":"91麻豆","type":1,"api":"https://91md.me/api.php/provide/vod/from/mdm3u8/","searchable":1,"quickSearch":1,"filterable":1}, 
-
-
 {"key":"dadiapi.com","name":"成人09 大地","type":0,"api":"http://dadiapi.com/api.php","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-// {"key":"大地","name":"大地","type":0,"api":"https://dadiapi.com/api.php","searchable":0,"quickSearch":0}, 
-// {"key":"大地采集","name":"大地av","type":0,"api":"https://dadiapi.com/apple_m3u8.php","playUrl":"https://play.dadiapi.com/watch?url=","searchable":1,"quickSearch":1,"filterable":1}, 
-// {"key":"zp053","name":"大地","type":0,"api":"https://dadiapi.com/api.php/provide/vod/at/xml","searchable":1,"quickSearch":1,"filterable":1}, 
-// {"key":"大地","name":"大地","type":0,"api":"https://dadiapi.com/api.php","searchable":1,"quickSearch":0,"filterable":1}, 
-// {"key":"大地","name":"大地","type":0,"api":"https://dadiapi.com/api.php/","searchable":1,"quickSearch":1,"filterable":1}, 
-
-
-//{"key":"llzxcj.com","name":"成人11?","type":0,"api":"http://llzxcj.com/inc/sck.php?ac=videolist","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-
-//{"key":"bttcj.com","name":"成人12? 博天堂","type":0,"api":"http://bttcj.com/inc/sapi.php","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-// {"key":"bttcj","name":"博天堂","type":0,"api":"http://bttcj.com/inc/sapi.php","playUrl":"https://jx.kujiexi.net/m3u8.php?url=","searchable":1,"quickSearch":1,"filterable":1}, 
-// {"key":"天堂福利","name":"天堂福利","type":0,"api":"http://bttcj.com/inc/sapi.php","searchable":0,"quickSearch":0,"filterable":1}, 
-// {"key":"bttcj","name":"博天堂","type":0,"api":"http://bttcj.com/inc/sapi.php","playUrl":"https://jx.kujiexi.net/m3u8.php?url=","searchable":1,"quickSearch":1,"filterable":1}, 
-
-
-
-//{"key":"f2dcj6.com","name":"成人14","type":0,"api":"http://f2dcj6.com/sapi?ac=videolist","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
 {"key":"api.11bat.com","name":"成人15","type":0,"api":"http://api.11bat.com/api.php/provide/vod/at/xml","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-
-//{"key":"api.maozyapi.com","name":"成人16 色猫","type":1,"api":"https://api.maozyapi.com/inc/apijson_vod.php","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-// {"key":"zp124","name":"色猫","type":0,"api":"https://api.maozyapi.com/inc/api.php","searchable":1,"quickSearch":1,"filterable":1}, 
-// {"key":"zp123","name":"色猫（慢）","type":0,"api":"https://api.maozyapi.com/inc/api.php/provide/vod/at/xml/","searchable":1,"quickSearch":1,"filterable":1}, 
-// {"key":"api.maozyapi.com","name":"成人32","type":1,"api":"https://api.maozyapi.com/inc/apijson_vod.php","quickSearch":1,"searchable":1,"filterable":1}, 
-// {"key":"色猫","name":"色猫","type":1,"api":"https://api.maozyapi.com/inc/apijson_vod.php","searchable":1,"quickSearch":1,"filterable":1}, 
-// {"key":"色猫2","name":"色猫2","type":0,"api":"https://api.maozyapi.com/inc/api.php","searchable":0,"quickSearch":0,"filterable":1}, 
-// {"key":"Sm","name":"Sm","type":0,"api":"https://api.maozyapi.com/inc/api.php"}, 
-// {"note":"list but won't play","key":"maozyapi","name":"?色猫", "type":0,"api":"https://api.maozyapi.com/inc/api.php/provide/vod/at/xml/","playUrl":"https://jx.kujiexi.net/m3u8.php?url=","searchable":1,"quickSearch":1,"filterable":1}, 
-
-
-// {"key":"apittzy.com","name":"成人18 探探","type":1,"api":"https://apittzy.com/api.php/provide/vod/","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-// {"key":"探探","name":"探探","type":0,"api":"https://apittzy.com/api.php/provide/vod/at/xml","playUrl":"https://jiexi.ttbfp1.com/m3u8/?url="}, 
-// {"key":"探探","name":"探探","type":1,"api":"https://apittzy.com/api.php/provide/vod","searchable":1,"quickSearch":1}, 
-// {"key":"apittzy.com","name":"成人47","type":1,"api":"https://apittzy.com/api.php/provide/vod/","quickSearch":1,"searchable":1,"filterable":1}, 
-
-
 {"key":"gdlsp.com","name":"成人19 香奶儿","type":0,"api":"https://www.gdlsp.com/api/xml.php","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-// {"key":"香奶儿","name":"香奶儿","type":0,"api":"https://www.gdlsp.com/api/xml.php"},
-// {"key":"gdlsE","name":"香奶儿","type":0,"api":"https://www.gdlsp.com/api/xml.php","searchable":1,"quickSearch":1,"filterable":1}, 
-// {"key":"gdlsp.com","name":"成人36","type":0,"api":"https://www.gdlsp.com/api/xml.php","quickSearch":1,"searchable":1,"filterable":1}, 
-// {"key":"香奶儿","name":"香奶儿","type":0,"api":"https://www.gdlsp.com/api/xml.php","searchable":1,"quickSearch":1,"filterable":1}, 
-// {"key":"gdlsp.com", "type":1,"api": "https://www.gdlsp.com/api/json.php", "isLock": true, "name": "香奶儿","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}}, 
-
 {"key":"msnii.com","name":"成人20 美少女","type":0,"api":"https://www.msnii.com/api/xml.php","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-// {"key":"msnii.com","name":"成人46","type":0,"api":"https://www.msnii.com/api/xml.php","quickSearch":1,"searchable":1,"filterable":1}, 
-// {"key":"美少女","name":"美少女","type":0,"api":"https://www.msnii.com/api/xml.php","searchable":1,"quickSearch":1,"filterable":1}, 
-// {"key":"msnii.com", "type":1,"api": "https://www.msnii.com/api/json.php", "isLock": true, "name": "美少女","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}}, 
-// {"key":"美少女","name":"美少女","type":0,"api":"https://www.msnii.com/api/xml.php","searchable":1,"quickSearch":1,"filterable":1}, 
 {"key":"xrbsp.com","name":"成人21 淫水机","type":0,"api":"https://www.xrbsp.com/api/xml.php","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
 {"key":"kxgav.com","name":"成人22 白嫖","type":0,"api":"https://www.kxgav.com/api/xml.php","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-// {"key":"kxgav.com", "type":1,"api": "https://www.kxgav.com/api/json.php", "isLock": true, "name": "白嫖","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}}, 
-// {"key":"白嫖","name":"白嫖","type":0,"api":"https://www.kxgav.com/api/xml.php"}, 
-// {"key":"kkzy.me","name":"成人23?","type":1,"api":"https://kkzy.me/api.php/provide/vod/","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
 {"key":"shayuapi.com","name":"成人24 鲨鱼","type":1,"api":"https://shayuapi.com/api.php/provide/vod/","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-
-
 {"key":"lbapi9.com","name":"成人26 乐播","type":1,"api":"https://lbapi9.com/api.php/provide/vod/","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-
 {"key":"jkunzyapi.com", "type":1,"api": "https://jkunzyapi.com/api.php/provide/vod/", "isLock": true, "name": "鸡坤","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
 {"key":"pgxdy.com", "type":1,"api": "https://www.pgxdy.com/api/json.php", "isLock": true, "name": "黄AV1","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
 {"key":"KpgxdyE","name":"黄AV2","type":0,"api":"https://www.pgxdy.com/api/xml.php","searchable":1,"quickSearch":1,"filterable":1},
-
-
 {"key":"ddapi.com", "type":1,"api": "https://api.ddapi.cc/api.php/provide/vod/", "isLock": true, "name": "滴滴1","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
 {"key":"ddapi2.com", "type":1,"api": "https://api.ddapi.cc/api.php/provide/vod/at/json", "isLock": true, "name": "滴滴2","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
 {"key":"zp059","name":"番号","type":0,"api":"http://fhapi9.com/api.php/provide/vod/at/xml","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"番号","name":"番号(卡切)","type":1,"api":"http://fhapi9.com/api.php/provide/vod/at/json","searchable":1,"quickSearch":1},
 {"key":"fhapi9.com", "type":1,"api": "http://fhapi9.com/api.php/provide/vod/", "isLock": true, "name": "番号3","playUrl": "json:http://127.0.0.1:10079/parse/?thread=0&proxy=&url=","searchable":1,"recordable":0,"style":{"type":"rect","ratio":1.33},"header":{"User-Agent":"Mozilla/5.0(WindowsNT10.0;Win64;x64)AppleWebKit/537.36(KHTML,likeGecko)Chrome/117.0.0.0Safari/537.36"}},
-
-
-//{"key":"kkzy.me","name":"成人51","type":1,"api":"https://kkzy.me/api.php/provide/vod/","quickSearch":1,"searchable":1,"filterable":1}, 
-
 {"key":"AIvin","name":"AIvin","type":0,"api":"http://lbapiby.com/api.php/provide/vod/at/xml"},
 {"key":"pwd_袜子","name":"袜子","type":0,"api":"https://www.msnii.com/api/xml.php","searchable":0,"quickSearch":0},
-
-// {"key":"狼友","name":"狼友","type":1,"api":"https://www.langyouzy.com/api.php/provide/vod/","searchable":0,"quickSearch":0}, 
 {"key":"色南国","name":"色南国","type":1,"api":"https://api.sexnguon.com/api.php/provide/vod/","searchable":0,"quickSearch":0},
-
-
-
 {"key":"91麻豆②","name":"91麻豆②","type":1,"api":"http://bt4.cc/api.php/provide/vod/from/mdm3u8/","tag":"qb,tj,rm","categories":[]},
-
-
-
-
-
-{"key":"佳丽","name":"佳丽","type":0,"api":"https://jializyzapi.com/api.php/provide/vod/at/xml/"},
-
-
-
-
-
-	  
+{"key":"佳丽","name":"佳丽","type":0,"api":"https://jializyzapi.com/api.php/provide/vod/at/xml/"},	  
 { "key": "恰逢有声小说(修复版)", "name": "恰逢有声小说(修复版)", "type": 3, "api": "./py/恰逢有声小说(修复版).py", "searchable": 1, "quickSearch": 1, "filterable": 1, "order_num": 0, "ext": "" },
 
 { "key": "ThePorn.py", "name": "ThePorn.py", "type": 3, "api": "./py/ThePorn.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "order_num": 0, "ext": "" },
@@ -249,12 +129,10 @@
 { "key": "香奶儿资源", "name": "香奶儿资源", "type": 1, "api": "https://www.gdlsp.com/api/json.php?ac=list", "searchable": 1, "quickSearch": 1, "filterable": 0 },
 { "key": "Jkun资源", "name": "Jkun资源", "type": 1, "api": "https://www.jkunzyapi.com/api.php/provide/vod/?ac=list", "searchable": 1, "quickSearch": 1, "filterable": 0 },
 { "key": "番茄资源", "name": "番茄资源", "type": 1, "api": "https://fqzy.me//api.php/provide/vod/?ac=list", "searchable": 1, "quickSearch": 1, "filterable": 0 },
-// { "key": "kxgav.com", "name": "开心果资源", "type": 0, "api": "https://www.kxgav.com/api/xml.php", "quickSearch": 1, "searchable": 1, "filterable": 1 },
 { "key": "湿乐园", "name": "湿乐园", "type": 1, "api": "https://xxavs.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 0 },{ "key": "优异资源", "name": "优异资源", "type": 1, "api": "https://a.uezy.pw/api.php/provide/vod/", "searchable": 1, "quickSearch": 0 },
 { "key": "丝袜资源", "name": "丝袜资源", "type": 1, "api": "https://siwazyw.tv/api.php/provide/vod/at/json/", "searchable": 1, "quickSearch": 0 },
 { "key": "黄AV资源", "name": "黄AV资源", "type": 1, "api": "https://www.pgxdy.com/api/json.php?ac=list", "searchable": 1, "quickSearch": 0 },
 { "key": "百花资源", "name": "百花资源", "type": 1, "api": "https://bhziyuan.com/api.php/provide/vod/", "searchable": 1, "quickSearch": 0 },
-// { "key": "黄色仓库", "name": "黄色仓库🍌", "type": 3, "api": "./lib/drpy2.min.js", "ext": "./js/黄色仓库.js", "jar":"https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar" },
 
 { "key": "地瓜视频", "name": "地瓜视频", "type": 3, "api": "./lib/drpy2.min.js", "searchable": 1, "quickSearch": 1, "filterable": 1, "order_num": 0, "ext": "./js/地瓜视频[密].js", "jar":"https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar" },
 { "key": "一点视频", "name": "一点视频", "type": 3, "api": "./lib/drpy2.min.js", "searchable": 1, "quickSearch": 1, "filterable": 1, "order_num": 0, "ext": "./js/一点视频.js", "jar":"https://raw.githubusercontent.com/FongMi/CatVodSpider/main/jar/custom_spider.jar" },
@@ -269,7 +147,6 @@
 { "key":"大地X资源站", "name":"大地X资源站", "type":0, "api":"https://dadiapi.com/api.php/provide/vod/", "searchable":1, "filterable":0, "changeable":1 },
 { "key": "四虎影视", "name": "四虎视频", "type": 3, "api": "./py/四虎视频.py", "searchable": 1, "changeable": 1, "quickSearch": 1, "filterable": 1, "playerType": 2 },
 { "key": "一个区", "name": "一个区", "type": 3, "api": "./py/一个区.py", "searchable": 1, "changeable": 1, "quickSearch": 1, "filterable": 1, "playerType": 2 },
-// { "key": "Jable", "name": "Jable", "type": 3, "api": "csp_Jable", "jar": "./jar/fm.jar", "searchable": 1, "changeable": 0 },
 { "key": "香蕉", "name": "香蕉", "type": 3, "api": "./py/香蕉.py", "searchable": 1, "changeable": 1, "quickSearch": 1, "filterable": 1, "playerType": 2 },
 { "key": "Pornhub.py", "name": "Pornhub.py", "type": 3, "api": "./py/Pornhub.py", "searchable": 1, "changeable": 1, "quickSearch": 1, "filterable": 1, "playerType": 2 },
 { "key": "撸先生.py", "name": "撸先生.py", "type": 3, "api": "./py/lav.py", "searchable": 1, "changeable": 1, "quickSearch": 1, "filterable": 1, "playerType": 2 },
@@ -282,7 +159,6 @@
 { "key": "超AAAA精品", "name": "超AAAA精品", "type": 3, "api": "csp_XBPQ", "jar":"./jar/XBPQ.jar", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": { "请求头": "User-Agent$MOBILE_UA", "主页url": "https://gxxxx13.xyz/123", "数组": "stui-vodlist__box&&</a", "图片": "data-original=\"&&\"", "标题": "title=\"&&\"", "副标题": "right\">&&<", "简介": "description\" content=\"&&在线", "链接": "href=\"&&\"", "跳转播放链接": "var player_*\"url\":\"&&\"", "搜索模式": "1", "搜索url": "/123/index.php/vod/search/page/{pg}/wd/{wd}.html", "分类数组": "<a&&/a>", "分类标题": ">&&<", "分类ID": "index.php/vod/type/id/&&.html", "分类url": "/123/index.php/vod/type/id/{cateId}/page/{catePg}.html;;z" } },
 { "key": "淫岛专场", "name": "淫岛专场", "type": 3, "api": "csp_XBPQ", "jar":"./jar/XBPQ.jar", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": { "请求头": "User-Agent$MOBILE_UA", "编码": "UTF-8", "主页url": "https://epy.sxbd2.yachts/cn/home/web/", "数组": "默认--cat\"&&thumb||首页--最新发布&&thumb", "标题": "默认--title=\"&&\"||首页--title=\"&&\"", "图片": "默认--data-original=\"&&\"||首页--data-src=\"&&\"", "链接": "默认--href=\"&&\"||首页--href=\"&&\"", "简介": "description\" content=\"&&\"", "搜索模式": "1", "搜索url": "https://epy.sxbd2.yachts/s/{wd}/page/{pg}.html", "搜索数组": "image-container&&</header>", "搜索标题": "title=\"&&\"", "搜索图片": "data-src=\"&&\"", "搜索链接": "href=\"&&\"", "分类url": "https://epy.sxbd2.yachts/vodtype/{cateId}-{catePg}.html;;z", "分类二次截取": "hulian\">&&</div>", "分类数组": "<a&&/a>", "分类标题": ">&&<", "分类ID": "/vodtype/&&.html" } },
                 
-// { "key": "麻豆", "name": "麻豆.jar", "type": 3, "changeable": 1, "filterable": 1, "api": "csp_XBPQ", "jar": "./jar/XBPQ.jar", "style": { "ratio": 1.7 }, "ext": { "发布url": "www.njav.sbs", "搜索url": "http://gcmd.cc/index.php/vod/search/page/{pg}/wd/{wd}.html", "分类": "日本视频$1#麻豆视频$2#国产视频$3", "分类url": "http://gcmd.cc/index.php/vod/show/class/{class}/id/{cateId}/page/{catePg}.html", "直接播放": "1" } },
 { "key": "csp_XYQHiker_ggjav", "name": "GGJAV.jar", "type": 3, "api": "csp_XYQHiker", "jar": "./jar/XYQ.jar", "searchable": 1, "quickSearch": 0, "filterable": 0, "ext": "https://raw.githubusercontent.com/xwyjc/lwang/main/XYQHike/ggjav.json", "style": { "type": "rect", "ratio": 1.6 } },
 { "key": "lavAPP.py", "name": "lavAPP.py", "type": 3, "searchable": 1, "quickSearch": 1, "filterable": 1, "api": "./py/lavAPP.py", "order_num": 5, "ext": "" },
 { "key": "Phb.py", "name": "Phb.py", "type": 3, "searchable": 1, "quickSearch": 1, "filterable": 1, "api": "./py/Phb.py", "order_num": 5, "ext": "" },
@@ -305,7 +181,6 @@
 { "key": "好色TV.py", "name": "好色TV.py", "type": 3, "searchable": 1, "quickSearch": 1, "filterable": 1, "api": "./py/好色TV.py", "order_num": 5, "ext": "" },
 { "key": "91热暴.py", "name": "91热暴.py", "type": 3, "searchable": 1, "quickSearch": 1, "filterable": 1, "api": "./py/91RB.py", "order_num": 5, "ext": "" },
 { "key": "py_MrJav", "name": "MRJav", "type": 4, "api": "https://py.doube.eu.org/spider?site=MrJav", "searchable": 1, "quickSearch": 0, "filterable": 0, "changeable": 0, "style": { "type": "rect", "ratio": 1.5 } },
-// { "key": "18AV", "name": "18AV(翻）", "playUrl": "json:http://127.0.0.1:7891/parse/?thread=0&proxy=&url=", "type": 3, "jar": "./jar/pg.jar", "api": "csp_Eighteen", "searchable": 0 },
 { "key": "BadNews", "name": "BadNews", "type": 4, "api": "https://py.doube.eu.org/spider?site=BadNews", "searchable": 1, "quickSearch": 0, "filterable": 0, "changeable": 0, "style": { "type": "rect", "ratio": 1.5 } },
 																																																
 { "key": "松视开通1", "name": "松视1", "type": 0, "api": "https://www.xrbsp.com/api/xml.php", "searchable": 0, "quickSearch": 0 },
@@ -361,34 +236,16 @@
 
 { "key": "13AV", "name": "13AV", "type": 3, "api": "csp_XBPQ", "jar": "./jar/XBPQ.jar", "style": { "type": "rect", "ratio": 1.5 }, "ext": { "主页url": "https://13av.com/", "过滤词": ".mp4", "数组": "\"col-6 col-sm-4 col-lg-3\"&&\"col-6 col-sm-4 col-lg-3\"", "图片": "data-src=\"&&\"", "标题": "href=\"*\">&&</a>", "副标题": "class=\"label\">&&</span>", "链接": "href=\"&&\"", "简介": "⚠️慢点撸，皮要掉了！！！", "分类url": "https://13av.com/type/{cateId}/{catePg}.html;;z", "分类": "角色剧情$5#直接开啪$6#主奴调教$7#" } },
 { "key": "18j.tv", "name": "18j.tv", "type": 3, "api": "csp_XBPQ", "jar": "./jar/XBPQ.jar", "spider": "./jar/XBPQ.jar", "ext": { "主页url": "https://18j.tv/", "直接播放": "1", "嗅探词": "index.m3u8#.mp4#m3u8#.m3u8#/tos/#.flv#video/tos", "图片": "data-original=\"&&\"", "标题": "title=\"&&\"", "链接": "href=\"&&\"", "分类url": "https://18j.tv/show/{cateId}/nid/1/page/{catePg}/sid/1/", "分类": "国产$1#日韩$2#欧美$3#伦理$4#动漫$16" } },
-{ "key": "18av", "name": "18AV", "type": 3, "api": "csp_XYQHiker", "jar": "./jar/xyqxbpq.jar", "searchable": 1, "quickSearch": 0, "filterable": 0, "ext": "./json/18av.json", "style": { "type": "rect", "ratio": 1.6 } },
 { "key": "170av", "name": "170av", "type": 3, "api": "csp_XYQHiker", "jar": "./jar/xyqxbpq.jar", "searchable": 1, "quickSearch": 0, "filterable": 0, "ext": "./json/170av.json", "style": { "type": "rect", "ratio": 1.6 } },
 { "key": "444咖啡", "name": "444咖啡", "type": 3, "api": "csp_XYQHiker", "jar": "./jar/xyqxbpq.jar", "searchable": 1, "quickSearch": 0, "filterable": 0, "ext": "./json/444咖啡.json", "style": { "type": "rect", "ratio": 1.6 } },
 { "key": "airav", "name": "AirAV", "type": 3, "api": "csp_XYQHiker", "jar": "./jar/xyqxbpq.jar", "searchable": 1, "quickSearch": 0, "filterable": 0, "ext": "./json/airav.json", "style": { "type": "rect", "ratio": 1.6 } },
 { "key": "kanav", "name": "KANAV", "type": 3, "api": "csp_XYQHiker", "jar": "./jar/xyqxbpq.jar", "searchable": 1, "quickSearch": 0, "filterable": 0, "ext": "./json/kanav.json", "style": { "type": "rect", "ratio": 1.6 } },
-
-		
-																																								 
-																																																	   
-																																																		  
-																																								   
-																																		 
-																																								  
-																																																	   
-																																	 
-																																																			
-																																											   
-																																									
-																																																			
-																																										
-																																											
-																																					   
-																																		
-																																																	  
-																																																			
-																																																																						   
-																																																																						   
-
+											   
+// {"--1-note":"no FongMi-tv","key":"SeHuaTang","name":"色花糖","type":3,"api":"csp_SeHuaTang","searchable":1,"quickSearch":1,"changeable":1,"filterable":0,"timeout":60,"style":{"type":"rect","ratio":1.5},"ext":"./lib/token.json"},
+{"--1-note":"no preview icon", "key":"Xojav","name":"XOJav","type":3,"api":"csp_Xojav","searchable":1,"quickSearch":1,"changeable":1,"filterable":0,"timeout":60,"ext":"null$$$proxy","style":{"type":"rect","ratio":1.5}},
+// {"key":"Cable","name":"CableAV","type":3,"api":"csp_Cable","searchable":1,"quickSearch":1,"changeable":1,"filterable":0,"timeout":60},
+{"--1-note":"no preview icon", "key":"AvTime","name":"AvTime","type":3,"api":"csp_AvTime","searchable":1,"changeable":0},
+{"--1-note":"no preview icon", "key":"Top888","name":"Top888","type":3,"api":"csp_Top888","searchable":1,"changeable":0},	
 {"key":"push_agent","name":"推送","type":3,"api":"csp_Push","searchable":1,"changeable":0,"ext":"./lib/token.json"}
 ],
 "rules":[
