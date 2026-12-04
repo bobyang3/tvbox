@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 {
   "4k影视": "https://quanzi.laoxianghuijia.cn",
   "小兵":"https://6vv.app",
@@ -18,26 +17,4 @@
   "嗨翻":"https://pan.hikerfans.com",
    "AUNEY":"http://121.227.25.116:8008",
   "sangxuesheng":"https://wangpan.sangxuesheng.com"
-=======
-{
-    "vodPic": "https://rogsoft.ddnsto.com/softcenter/softcenter/res/icon-alist.png",
-    "drives": [
-        {
-            "name": "小雅",
-            "server": "http://alist.xiaoya.pro"
-        },
-        {
-            "name": "触光",
-            "server": "https://pan.ichuguang.com"
-        },
-        {
-            "name": "魔都云",
-            "server": "https://cdn.modupan.com"
-        },
-        {
-            "name": "七米蓝",
-            "server": "https://al.chirmyram.com"
-        }
-    ]
->>>>>>> ef58ea9c8cafb25e7383aa990fd184bef867d6ae
 }
