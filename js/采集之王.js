@@ -1,10 +1,10 @@
-globalThis.getRandomItem = function(items) {
+globalThis.getRandomItem = function (items) {
     return items[Math.random() * items.length | 0];
 }
 var rule = {
     title: '采集之王[合]',
     author: '道长',
-    version: '20240706 beta17',
+    version: '20240705 beta16',
     update_info: ``.trim(),
     host: '',
     homeTid: '',
@@ -79,7 +79,6 @@ var rule = {
                     searchable: it.searchable !== 0,
                     api: it.api || '',
                     cate_exclude: it.cate_exclude || '',
-                    cate_excludes: it.cate_excludes || [],
                 };
                 _classes.push(_obj);
                 try {
@@ -89,21 +88,20 @@ var rule = {
                     } else {
                         json1 = JSON.parse(request(urljoin(_obj.type_id, _obj.api || rule.classUrl))).class;
                     }
-                    if (_obj.cate_excludes && Array.isArray(_obj.cate_excludes) && _obj.cate_excludes.length > 0) {
-                        json1 = json1.filter(cl => !_obj.cate_excludes.includes(cl.type_name));
-                    } else if (_obj.cate_exclude) {
+                    if (_obj.cate_exclude) {
                         json1 = json1.filter(cl => !new RegExp(_obj.cate_exclude, 'i').test(cl.type_name));
                     }
                     rule.filter[_obj.type_id] = [{
-                        "key": "类型",
-                        "name": "类型",
-                        "value": json1.map(i => {
-                            return {
-                                "n": i.type_name,
-                                'v': i.type_id
-                            }
-                        })
-                    }];
+                            "key": "类型",
+                            "name": "类型",
+                            "value": json1.map(i => {
+                                return {
+                                    "n": i.type_name,
+                                    'v': i.type_id
+                                }
+                            })
+                        }
+                    ];
                     if (json1.length > 0) {
                         rule.filter_def[it.url] = {
                             "类型": json1[0].type_id
@@ -111,13 +109,15 @@ var rule = {
                     }
                 } catch (e) {
                     rule.filter[it.url] = [{
-                        "key": "类型",
-                        "name": "类型",
-                        "value": [{
-                            "n": "全部",
-                            "v": ""
-                        }]
-                    }];
+                            "key": "类型",
+                            "name": "类型",
+                            "value": [{
+                                    "n": "全部",
+                                    "v": ""
+                                }
+                            ]
+                        }
+                    ];
                 }
             });
             rule.classes = _classes;
@@ -208,7 +208,6 @@ var rule = {
                 log('end:' + end);
                 log('搜索模式:' + searchMode);
                 log('精准搜索:' + rule.search_match);
-                log('强制获取图片:' + rule.search_pic);
                 if (start < canSearch.length) {
                     let search_classes = canSearch.slice(start, end);
                     let urls = [];
@@ -279,7 +278,7 @@ var rule = {
                                 }
                             }
                         });
-                        let rets2 = reqUrls2.length > 0 ? batchFetch(reqUrls2) : [];
+                        let rets2 = batchFetch(reqUrls2);
                         for (let k = 0; k < results_list.length; k++) {
                             let result_data = results_list[k].data;
                             if (!results_list[k].has_pic) {
