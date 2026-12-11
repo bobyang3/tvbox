@@ -1,0 +1,24 @@
+# Project Skill: update-region-emoji
+# This skill standardizes region/area names with emoji in filter arrays
+The skill is now ready to use with these specifications:
+Skill covers these file formats: JSON, JS (containing JSON), PY , XML, YAML
+
+
+# Supported region name patterns - adds emoji to "n" values:
+# - 中国 → 🇨🇳中国
+# - 内地 → 🇨🇳中国 (v unchanged)
+# - 大陆 → 🇨🇳中国 (v unchanged)
+# - 台湾 → 🇹🇼台湾
+# - 中国台湾 → 🇹🇼台湾
+# - 香港 → 🇭🇰香港
+# - 中国香港 → 🇭🇰香港
+and all other country with emoji, such as 🇨🇳中国, 🇭🇰香港, 🇹🇼台湾, 🇺🇸美国, 🇫🇷法国, 🇬🇧英国, 🇯🇵日本 , 🇰🇷韩国, 🇩🇪德国...etc
+
+# Does NOT modify:
+# - "v" values under any circumstances
+# - Non-region entries (types, years, categories, etc.)
+# - Files outside this project directory
+
+# Pattern matching:
+# Looks for filter arrays with "key": "area" or "key": "region"
+# Updates "n" values matching known region patterns
