@@ -1,8 +1,8 @@
 name: Update xiaosa
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "20 5 * * *"
+#  schedule:
+#    - cron: "20 5 * * *"
   push:
     branches:
       - master
