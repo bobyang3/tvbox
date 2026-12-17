@@ -12,9 +12,6 @@
  👇👇測試區👇👇,#genre#
  ,abc://a.b/c.m3u8
 
-
-
-
 極速 | 港台,#genre#
 民視,rtmp://f13h.mine.nu/sat/tv051
 華視,rtmp://f13h.mine.nu/sat/tv111

@@ -1,7 +1,7 @@
 {
-"spider":"./jar/fan.txt;md5;0e3d57414d7927d36066d0e69914f477",
-"wallpaper":"https://深色壁纸.xxooo.cf/",
-
+    "spider":"./jar/fan.txt",
+    "wallpaper":"https://wallpaper-1tg.pages.dev/",
+    
 "sites":[
 {"key":"豆豆","name":"备用公众号【叨观荐影】","type": 3, "api": "csp_DouDou","searchable": 0,"quickSearch": 0,"filterable": 0},
 {"key":"玩偶","name":"👽玩偶哥哥┃4K弹幕","type":3,"api":"csp_WoGG","searchable":1,"quickSearch":1,"changeable":0, "ext": {"Cloud-drive":"tvfan/Cloud-drive.txt","from":"4k|auto","siteUrl":"https://www.wogg.net/","danMu":"弹"}},

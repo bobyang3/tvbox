@@ -16,32 +16,31 @@
 高點綜合,http://?id=toptv_twn
 JET綜合,http://?id=jet
 壹新聞,http://?id=yinews
-amc電影,http://?id=starmoviesgold_twn
+
 緯來育樂,http://?id=videolandmax
-NHK,http://?id=NHK
 
 
-AXN, http://?id=axn_twn
-CINEMAX, http://?id=cinemax_twn
-EYE戲劇, http://?id=eyetvxiju_twn
-EYE旅遊, http://?id=eyetvtravel_twn
-HBO, http://?id=hbohd_twn
-HBO Family, http://?id=fyi_twn
+
+
+~EYE戲劇, http://?id=eyetvxiju_twn
+~EYE旅遊, http://?id=eyetvtravel_twn
+
+
 好萊塢電影台, http://?id=hollywoodmovies_twn
-MTV Live, http://?id=mtvhd_twn
+
 TLC旅遊生活, http://?id=tlc_twn
 東森新聞, http://?id=ettvnews
-TVBS HD, http://?id=tvbs
-TVBS新聞, http://?id=tvbs_n
-TVBS歡樂台, http://?id=tvbshuanle_twn
+
+
+
 三立台灣台, http://?id=sanlitaiwan
 三立戲劇台, http://?id=sanlixiju_twn
 三立綜合台, http://?id=sanlizhonghe
-三立都会台, http://?id=sanlidouhui
+
 中天亞洲台, http://?id=ctiasia_twn
-中天娱樂, http://?id=ctient
+
 中天新聞HD, http://?id=ctinews
-中天綜合, http://?id=ctizhonghe
+
 亞洲旅遊台, http://?id=asiatravel_twn
 亞洲美食, http://?id=afc_twn
 八大戲劇, http://?id=badadrama
@@ -49,7 +48,7 @@ TVBS歡樂台, http://?id=tvbshuanle_twn
 八大綜合, http://?id=badazhonghe
 八大娱乐,http://?id=badaentertain
 公視, http://?id=ctv_taiwan
-公視2, http://?id=ctv2_twn
+公視台語台, http://?id=ctv2_twn
 民視, http://?id=ftvhd_taiwan
 民視第一台, http://?id=lunghuajingdian_twn
 民視台灣台, http://?id=ftvtaiwan_twn
@@ -64,13 +63,13 @@ TVBS歡樂台, http://?id=tvbshuanle_twn
 華藝綜合, http://?id=weishichinese_twn
 大愛一台, http://?id=daai_twn
 寰宇新聞, http://?id=huanyuxinwen_twn
-寰宇財經台, http://?id=huanyutaiwan_twn
+信吉現場直播, http://?id=huanyutaiwan_twn
 年代新聞, http://?id=niandainews_twn
 愛爾達影劇, http://?id=eltayingju_twn
 愛爾達體育 1, http://?id=eltasport_twn
 愛爾達體育 2, http://?id=eltasport2_twn
 愛爾達體育 3, http://?id=eltasport3_twn
-ELEVEN 1, http://?id=golfchannel_twn
+~ELEVEN 1, http://?id=golfchannel_twn
 博斯網球, http://?id=bositennis_twn
 博斯運動1, http://?id=bosisport1_twn
 博斯運動2, http://?id=bosisport2_twn
@@ -82,8 +81,8 @@ ELEVEN 1, http://?id=golfchannel_twn
 野生動物, http://?id=natgeowild_twn
 動物星球, http://?id=animalplanet_twn
 時尚, http://?id=fashiontv_twn
-Discovery Asia, http://?id=discoverytwn_twn
-Discovery HD, http://?id=discoveryhd_twn
+~Discovery Asia, http://?id=discoverytwn_twn
+~Discovery HD, http://?id=discoveryhd_twn
 東森戲劇, http://?id=ettvdrama
 東森洋片, http://?id=ettvwestern
 東森綜合, http://?id=ettvzhonghe
@@ -97,11 +96,11 @@ Discovery HD, http://?id=discoveryhd_twn
 緯來育乐,http://?id=videolandyule
 緯來精彩,http://?id=videolandspecial_twn
 美亞電影, http://?id=meiyamovie_twn
-BBC World News, http://?id=bbcnews_twn
-Bloomberg News, http://?id=bloomberg_twn
+~BBC World News, http://?id=bbcnews_twn
+~Bloomberg News, http://?id=bloomberg_twn
 Fox News, http://?id=foxnews_twn
 阿里郎, http://?id=arirang_twn
-CN卡通, http://?id=momo1_twn
+
 靖天卡通台, http://?id=jingtiancartoon_twn
 靖天國際台, http://?id=jingtianintl_twn
 非凡新聞, http://?id=feifannews_twn
@@ -445,7 +444,7 @@ BBC Earth HD, http://?id=bbcearth_twn
 BBC Earth Lifestyle, http://?id=bbclifestyle_twn
 CI, http://?id=ci_twn
 Discovery Asia, http://?id=discoverytwn_twn
-Discovery HD, http://?id=discoveryhd_twn
+
 Fashion TV, http://?id=fashiontv_twn
 Foodnetwork Hd, http://?id=Foodnetwork_mega
 HGTV, http://?id=HGTV
@@ -593,18 +592,23 @@ YTN Korean, http://?id=ytnkorean_korea
 YTN Science, http://?id=ytnscience_korea
 YTN, http://?id=ytn_korea
 Yonhap News, http://?id=yonhapnews_korea
+
 日本 Japan,#genre#
-BS-TBS, http://?id=bstbs_japan
-BSジャパン 181, http://?id=bs181_japan
-BSフジ BS Fuji, http://?id=bsfuji_japan
-CNA Japan, http://?id=cna_japan
-JET 綜合, http://?id=jettv_japan
-NHK Oaska, http://?id=nhkosaka_japan
-NHK World, http://?id=nhkworld_japan
-NHK-E, http://?id=nhke_japan
-NHK-総合-2, http://?id=nhkg_japan
-NHKBS1, http://?id=nhkbs1_japan
-NHKBSプレミア Premium, http://?id=nhkpremium_japan
-TOKYOMX, http://?id=tokyomx_japan
-テレビ朝日 Asahi TV, http://?id=asahitv_japan
-テレビ東京 Tokyo TV, http://?id=tokyotv_japan
+NHK,http://?id=NHK
+
+測試 Test,#genre#
+amc電影,http://?id=starmoviesgold_twn
+NHK,http://?id=NHK
+AXN, http://?id=axn_twn
+CINEMAX, http://?id=cinemax_twn
+HBO, http://?id=hbohd_twn
+HBO Family, http://?id=fyi_twn
+MTV Live, http://?id=mtvhd_twn
+CN卡通, http://?id=momo1_twn
+TVBS HD, http://?id=tvbs
+TVBS新聞, http://?id=tvbs_n
+TVBS歡樂台, http://?id=tvbshuanle_twn
+三立都会台, http://?id=sanlidouhui
+中天娱樂, http://?id=ctient
+中天綜合, http://?id=ctizhonghe
+
