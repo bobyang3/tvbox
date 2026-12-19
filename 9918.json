@@ -36,7 +36,7 @@
 { "key": "py_AiDou", "name": "📡AiDou(T4)直播", "type": 4, "api2": "https://py.doube.eu.org/spider?site=AiDou", "api": "./json/aidou4t.json", "searchable": 1, "quickSearch": 0, "filterable": 0, "changeable": 0, "style": { "type": "rect", "ratio": 1.5 } },
 { "key": "py_rou", "name": "📡Rou(T3)直播", "type": 3, "api2": "https://d.kstore.dev/download/14756/python/vod_rou.py", "api": "./py/vod_rou.py", "searchable": 1, "quickSearch": 0, "filterable": 0, "changeable": 0 },
 
-
+{"key": "huangguo_fongmi",      "name": "黄果短剧",      "type": 3,      "api": "https://github.com/jinshengchan/huangguo-fongmi/raw/refs/heads/main/huangguo_fongmi.js",      "api2": "js/huangguo_fongmi.js",       "searchable": 1,      "quickSearch": 0,      "filterable": 0,      "changeable": 0    },  
 {"key":"senlinzy.com","name":"森林","type":1,"api":"https://slapibf.com/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 {"key":"didizy.com","name":"滴滴","type":1,"api":"https://api.ddapi.cc/api.php/provide/vod/?ac=list","searchable":1,"filterable":1},
 {"key":"jingpinx.com","name":"精品下","type":1,"api":"https://www.jingpinx.com//api.php/provide/vod/?ac=list","searchable":1,"filterable":1},

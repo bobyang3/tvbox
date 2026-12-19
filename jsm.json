@@ -22,7 +22,6 @@
 {"key": "csp_XBPQ_olevod_com", "name": "🏘️點直播源 http://RobYang.dpdns.org", "name2": "歐樂COM (濾)", "type": 3, "api": "csp_XBPQ", "jar": "./jar/xyqxbpq.jar", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": "./json/olevod_com_xbpq.json"},
 {"key": "OleLive", "name": "欧乐影院(濾)[py]", "type": 3, "api": "./py/OleLive.py", "searchable": 1, "quickSearch": 1, "filterable": 1, "changeable": 1},
 {"key": "csp_If101", "name": "️影視| If101(無濾)", "type": 3, "api": "csp_XBPQ", "jar": "./jar/xyqxbpq.jar", "searchable": 1, "quickSearch": 1, "filterable": 1, "ext": {"简介": "content_desc context clearfix\">&&</span>", "分类url": "https://www.olehdtv.com/index.php/vod/show/by/time/id/{cateId}/page/{catePg}/year/{year}.html", "分类": "電視劇$2#電影$1#動漫$4#綜藝$3"}},
-{"key": "huangguo_fongmi",      "name": "黄果短剧",      "type": 3,      "api": "https://github.com/jinshengchan/huangguo-fongmi/raw/refs/heads/main/huangguo_fongmi.js",      "api2": "js/huangguo_fongmi.js",       "searchable": 1,      "quickSearch": 0,      "filterable": 0,      "changeable": 0    },  
     // === 独立站点 / Single Sources ===
 {"key": "TVB云播", "name": "TVB云播(濾)[py]", "type": 3, "api": "./py/TVB云播.py", "searchable": 1, "quickSearch": 1, "filterable": 0, "changeable": 1},
 {"key": "italkbbtv", "name": "ITalkBB(無濾)[py]", "type": 3, "api": "./py/ITalkBBTV.py", "searchable": 1, "quickSearch": 1, "filterable": 0, "changeable": 1},
